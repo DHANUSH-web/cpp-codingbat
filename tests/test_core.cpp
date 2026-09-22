@@ -316,6 +316,30 @@ TEST(ShiftLeft, CodingBat)
         EXPECT_EQ(EXP3.at(i), TEST3.at(i));
 }
 
+TEST(TenRun, CodingBat)
+{
+    std::vector<int> TEST_ARR1 = {2, 10, 3, 4, 20, 5};
+    std::vector<int> TEST_ARR2 = {10, 1, 20, 2};
+    std::vector<int> TEST_ARR3 = {10, 1, 9, 20};
+
+    std::vector<int> EXP_ARR1 = {2, 10, 10, 10, 20, 20};
+    std::vector<int> EXP_ARR2 = {10, 10, 20, 20};
+    std::vector<int> EXP_ARR3 = {10, 10, 10, 20};
+
+    std::vector<int> TEST1 = ten_run(TEST_ARR1);
+    std::vector<int> TEST2 = ten_run(TEST_ARR2);
+    std::vector<int> TEST3 = ten_run(TEST_ARR3);
+
+    for (int i = 0; i < TEST_ARR1.size(); i++)
+        EXPECT_EQ(EXP_ARR1.at(i), TEST1.at(i));
+
+    for (int i = 0; i < TEST_ARR2.size(); i++)
+        EXPECT_EQ(EXP_ARR2.at(i), TEST2.at(i));
+
+    for (int i = 0; i < TEST_ARR3.size(); i++)
+        EXPECT_EQ(EXP_ARR3.at(i), TEST3.at(i));
+}
+
 TEST(Pre4, CodingBat)
 {
     std::vector<int> TEST_ARR1 = {1, 2, 4, 1};

@@ -321,7 +321,15 @@ std::vector<int> pre4(std::vector<int> nums)
     arr.push_back(nums.at(i));
   }
 
-  return arr; 
+  return arr;
+}
+
+std::vector<int> ten_run(std::vector<int> nums)
+{
+  for (int i = 0; i < nums.size()-1; i++)
+    if (nums.at(i) % 10 == 0 && nums.at(i+1) % 10 != 0)
+      nums[i+1] = nums[i];
+  return nums;
 }
 
 std::vector<int> post4(std::vector<int> nums)
