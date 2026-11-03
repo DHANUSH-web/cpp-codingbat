@@ -1,4 +1,3 @@
-#include <iostream>
 #include <vector>
 #include "core.hpp"
 
@@ -308,4 +307,19 @@ std::vector<int> shift_left(std::vector<int> nums)
   nums[nums.size()-1] = temp;
 
   return nums;
+}
+
+std::vector<int> pre4(std::vector<int> nums)
+{
+  std::vector<int> arr;
+
+  for (int i = 0; i < nums.size(); i++)
+  {
+    if (nums.at(i) == 4)
+      break;
+
+    arr.push_back(nums.at(i));
+  }
+
+  return arr; 
 }
