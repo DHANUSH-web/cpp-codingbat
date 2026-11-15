@@ -323,3 +323,26 @@ std::vector<int> pre4(std::vector<int> nums)
 
   return arr; 
 }
+
+std::vector<int> post4(std::vector<int> nums)
+{
+  int index = -1;
+
+  for (int i = nums.size()-1; i >= 0; i--)
+  {
+    if (nums.at(i) == 4)
+    {
+      index = i;
+      break;
+    }
+  }
+
+  if (index == -1) return nums;
+
+  std::vector<int> arr;
+
+  for (int i = index + 1; i < nums.size(); i++)
+    arr.push_back(nums.at(i));
+
+  return arr;
+}

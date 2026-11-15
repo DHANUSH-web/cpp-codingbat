@@ -339,3 +339,27 @@ TEST(Pre4, CodingBat)
     for (int i = 0; i < EXP3.size(); i++)
         EXPECT_EQ(EXP3.at(i), TEST3.at(i));
 }
+
+TEST(Post4, CodingBat)
+{
+    std::vector<int> TEST_ARR1 = {2, 4, 1, 2};
+    std::vector<int> TEST_ARR2 = {4, 1, 4, 2};
+    std::vector<int> TEST_ARR3 = {4, 4, 1, 2, 3};
+
+    std::vector<int> EXP1 = {1, 2};
+    std::vector<int> EXP2 = {2};
+    std::vector<int> EXP3 = {1, 2, 3};
+
+    std::vector<int> TEST1 = post4(TEST_ARR1);
+    std::vector<int> TEST2 = post4(TEST_ARR2);
+    std::vector<int> TEST3 = post4(TEST_ARR3);
+
+    for (int i = 0; i < EXP1.size(); i++)
+        EXPECT_EQ(EXP1.at(i), TEST1.at(i));
+
+    for (int i = 0; i < EXP2.size(); i++)
+        EXPECT_EQ(EXP2.at(i), TEST2.at(i));
+
+    for (int i = 0; i < EXP3.size(); i++)
+        EXPECT_EQ(EXP3.at(i), TEST3.at(i));
+}
