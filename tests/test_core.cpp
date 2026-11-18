@@ -2,7 +2,7 @@
 #include "core.hpp"
 
 // tea_party tests
-TEST(TeaParty, CodingBat) {
+TEST(CodingBat, TeaParty) {
     EXPECT_EQ(tea_party(6, 8), 1);
     EXPECT_EQ(tea_party(3, 8), 0);
     EXPECT_EQ(tea_party(8, 3), 0);
@@ -11,7 +11,7 @@ TEST(TeaParty, CodingBat) {
 }
 
 // fizz_string tests
-TEST(FizzString, CodingBat) {
+TEST(CodingBat, FizzString) {
     EXPECT_EQ(fizz_string("fig"), "Fizz");
     EXPECT_EQ(fizz_string("dib"), "Buzz");
     EXPECT_EQ(fizz_string("fib"), "FizzBuzz");
@@ -19,7 +19,7 @@ TEST(FizzString, CodingBat) {
 }
 
 // fizz_string2 tests
-TEST(FizzString2, CodingBat) {
+TEST(CodingBat, FizzString2) {
     EXPECT_EQ(fizz_string2(1), "1!");
     EXPECT_EQ(fizz_string2(2), "2!");
     EXPECT_EQ(fizz_string2(3), "Fizz!");
@@ -30,14 +30,14 @@ TEST(FizzString2, CodingBat) {
 }
 
 // two_as_one tests
-TEST(TwoAsOne, CodingBat) {
+TEST(CodingBat, TwoAsOne) {
     EXPECT_TRUE(two_as_one(1, 2, 3));
     EXPECT_TRUE(two_as_one(3, 1, 2));
     EXPECT_TRUE(two_as_one(3, 2, 1));
     EXPECT_FALSE(two_as_one(3, 2, 2));
 }
 
-TEST(Sum67, CodingBat) {
+TEST(CodingBat, Sum67) {
     std::vector<int> TEST_ARR1 = {1, 2, 2};
     std::vector<int> TEST_ARR2 = {1, 2, 2, 6, 99, 99, 7};
     std::vector<int> TEST_ARR3 = {1, 1, 6, 7, 2};
@@ -57,7 +57,7 @@ TEST(Sum67, CodingBat) {
     EXPECT_EQ(7, sum67(TEST_ARR8));
 }
 
-TEST(Has22, CodingBat) {
+TEST(CodingBat, Has22) {
     const std::vector<int> TEST_ARR1 = {1, 2, 2};
     const std::vector<int> TEST_ARR2 = {1, 2, 1, 2, 7};
     const std::vector<int> TEST_ARR3 = {1, 1, 2};
@@ -67,7 +67,7 @@ TEST(Has22, CodingBat) {
     EXPECT_FALSE(has22(TEST_ARR3));
 }
 
-TEST(Lucky13, CodingBat) {
+TEST(CodingBat, Lucky13) {
     const std::vector<int> TEST_ARR1 = {0, 2, 4};
     const std::vector<int> TEST_ARR2 = {1, 2, 3};
     const std::vector<int> TEST_ARR3 = {1, 2, 4};
@@ -77,7 +77,7 @@ TEST(Lucky13, CodingBat) {
     EXPECT_FALSE(lucky13(TEST_ARR3));
 }
 
-TEST(Sum28, CodingBat) {
+TEST(CodingBat, Sum28) {
     const std::vector<int> TEST_ARR1 = {2, 3, 2, 2, 4, 2};
     const std::vector<int> TEST_ARR2 = {2, 3, 2, 2, 4, 2, 2};
     const std::vector<int> TEST_ARR3 = {1, 2, 3, 4};
@@ -87,7 +87,7 @@ TEST(Sum28, CodingBat) {
     EXPECT_FALSE(sum28(TEST_ARR3));
 }
 
-TEST(More14, CodingBat) {
+TEST(CodingBat, More14) {
     const std::vector<int> TEST_ARR1 = {1, 4, 1};
     const std::vector<int> TEST_ARR2 = {1, 4, 1, 4};
     const std::vector<int> TEST_ARR3 = {1, 1};
@@ -97,7 +97,7 @@ TEST(More14, CodingBat) {
     EXPECT_TRUE(more14(TEST_ARR3));
 }
 
-TEST(FizzArray, CodingBat) {
+TEST(CodingBat, FizzArray) {
     const std::vector<int> TEST1 = fizz_array(4);
     const std::vector<int> TEST2 = fizz_array(1);
     const std::vector<int> TEST3 = fizz_array(10);
@@ -118,7 +118,7 @@ TEST(FizzArray, CodingBat) {
         EXPECT_EQ(TEST_ARR3.at(i), TEST3.at(i));
 }
 
-TEST(Only14, CodingBat) {
+TEST(CodingBat, Only14) {
     const std::vector<int> TEST_ARR1 = {1, 4, 1, 4};
     const std::vector<int> TEST_ARR2 = {1, 4, 2, 4};
     const std::vector<int> TEST_ARR3 = {1, 1};
@@ -128,7 +128,7 @@ TEST(Only14, CodingBat) {
     EXPECT_TRUE(only14(TEST_ARR3));
 }
 
-TEST(FizzArray2, CodingBat) {
+TEST(CodingBat, FizzArray2) {
     const std::vector<std::string> TEST1 = fizz_array2(4);
     const std::vector<std::string> TEST2 = fizz_array2(1);
     const std::vector<std::string> TEST3 = fizz_array2(10);
@@ -149,7 +149,7 @@ TEST(FizzArray2, CodingBat) {
         EXPECT_EQ(TEST_ARR3.at(i), TEST3.at(i));
 }
 
-TEST(No14, CodingBat) {
+TEST(CodingBat, No14) {
     const std::vector<int> TEST_ARR1 = {1, 2, 3};
     const std::vector<int> TEST_ARR2 = {1, 2, 3, 4};
     const std::vector<int> TEST_ARR3 = {2, 3, 4};
@@ -159,7 +159,7 @@ TEST(No14, CodingBat) {
     EXPECT_TRUE(no14(TEST_ARR3));
 }
 
-TEST(IsEverywhere, CodingBat) {
+TEST(CodingBat, IsEverywhere) {
     const std::vector<int> TEST_ARR1 = {1, 2, 1, 3};
     const std::vector<int> TEST_ARR2 = {1, 2, 1, 3};
     const std::vector<int> TEST_ARR3 = {1, 2, 1, 3, 4};
@@ -169,7 +169,7 @@ TEST(IsEverywhere, CodingBat) {
     EXPECT_FALSE(is_everywhere(TEST_ARR3, 1));
 }
 
-TEST(Either24, CodingBat) {
+TEST(CodingBat, Either24) {
     const std::vector<int> TEST_ARR1 = {1, 2, 2};
     const std::vector<int> TEST_ARR2 = {4, 4, 1};
     const std::vector<int> TEST_ARR3 = {4, 4, 1, 2, 2};
@@ -179,7 +179,7 @@ TEST(Either24, CodingBat) {
     EXPECT_FALSE(either24(TEST_ARR3));
 }
 
-TEST(MatchUp, CodingBat) {
+TEST(CodingBat, MatchUp) {
     const std::vector<int> TEST_ARR11 = {1, 2, 3};
     const std::vector<int> TEST_ARR12 = {2, 3, 10};
 
@@ -194,7 +194,7 @@ TEST(MatchUp, CodingBat) {
     EXPECT_EQ(match_up(TEST_ARR31, TEST_ARR32), 2);
 }
 
-TEST(Has77, CodingBat) {
+TEST(CodingBat, Has77) {
     const std::vector<int> TEST_ARR1 = {1, 7, 7};
     const std::vector<int> TEST_ARR2 = {1, 7, 1, 7};
     const std::vector<int> TEST_ARR3 = {1, 7, 1, 1, 7};
@@ -204,7 +204,7 @@ TEST(Has77, CodingBat) {
     EXPECT_FALSE(has77(TEST_ARR3));
 }
 
-TEST(Has12, CodingBat) {
+TEST(CodingBat, Has12) {
     const std::vector<int> TEST_ARR1 = {1, 3, 2};
     const std::vector<int> TEST_ARR2 = {1, 2, 3};
     const std::vector<int> TEST_ARR3 = {1, 3, 2, 1, 7};
@@ -216,7 +216,7 @@ TEST(Has12, CodingBat) {
     EXPECT_FALSE(has12(TEST_ARR4));
 }
 
-TEST(ModThree, CodingBat) {
+TEST(CodingBat, ModThree) {
     const std::vector<int> TEST_ARR1 = {2, 1, 3, 5};
     const std::vector<int> TEST_ARR2 = {2, 1, 2, 5};
     const std::vector<int> TEST_ARR3 = {2, 4, 2, 5};
@@ -226,7 +226,7 @@ TEST(ModThree, CodingBat) {
     EXPECT_TRUE(mod_three(TEST_ARR3));
 }
 
-TEST(HaveThree, CodingBat) {
+TEST(CodingBat, HaveThree) {
     const std::vector<int> TEST_ARR1 = {3, 1, 3, 1, 3};
     const std::vector<int> TEST_ARR2 = {3, 1, 3, 3};
     const std::vector<int> TEST_ARR3 = {3, 4, 3, 3, 4};
@@ -236,7 +236,7 @@ TEST(HaveThree, CodingBat) {
     EXPECT_FALSE(have_three(TEST_ARR3));
 }
 
-TEST(TwoTwo, CodingBat) {
+TEST(CodingBat, TwoTwo) {
     const std::vector<int> TEST_ARR1 = {4, 2, 2, 3};
     const std::vector<int> TEST_ARR2 = {2, 2, 4};
     const std::vector<int> TEST_ARR3 = {2, 2, 4, 2};
@@ -246,7 +246,7 @@ TEST(TwoTwo, CodingBat) {
     EXPECT_FALSE(two_two(TEST_ARR3));
 }
 
-TEST(SameEnds, CodingBat) {
+TEST(CodingBat, SameEnds) {
     const std::vector<int> TEST_ARR = {4, 2, 2, 3, 5, 4, 2};
 
     EXPECT_FALSE(same_ends(TEST_ARR, 1));
@@ -254,7 +254,7 @@ TEST(SameEnds, CodingBat) {
     EXPECT_FALSE(same_ends(TEST_ARR, 3));
 }
 
-TEST(TripleUp, CodingBat) {
+TEST(CodingBat, TripleUp) {
     const std::vector<int> TEST_ARR1 = {1, 4, 5, 6, 2};
     const std::vector<int> TEST_ARR2 = {1, 2, 3};
     const std::vector<int> TEST_ARR3 = {1, 2, 4};
@@ -264,7 +264,7 @@ TEST(TripleUp, CodingBat) {
     EXPECT_FALSE(triple_up(TEST_ARR3));
 }
 
-TEST(FizzArray3, CodingBat)
+TEST(CodingBat, FizzArray3)
 {
     const std::vector<int> TEST_ARR1 = {5, 6, 7, 8, 9};
     const std::vector<int> TEST_ARR2 = {11, 12, 13, 14, 15, 16, 17};
@@ -292,7 +292,7 @@ TEST(FizzArray3, CodingBat)
         EXPECT_EQ(TEST_ARR3[i], TEST3[i]);
 }
 
-TEST(ShiftLeft, CodingBat)
+TEST(CodingBat, ShiftLeft)
 {
     std::vector<int> TEST_ARR1 = {5, 1, 2, 3, 4};
     std::vector<int> TEST_ARR2 = {1, 2};
@@ -316,7 +316,7 @@ TEST(ShiftLeft, CodingBat)
         EXPECT_EQ(EXP3.at(i), TEST3.at(i));
 }
 
-TEST(TenRun, CodingBat)
+TEST(CodingBat, TenRun)
 {
     std::vector<int> TEST_ARR1 = {2, 10, 3, 4, 20, 5};
     std::vector<int> TEST_ARR2 = {10, 1, 20, 2};
@@ -340,7 +340,7 @@ TEST(TenRun, CodingBat)
         EXPECT_EQ(EXP_ARR3.at(i), TEST3.at(i));
 }
 
-TEST(Pre4, CodingBat)
+TEST(CodingBat, Pre4)
 {
     std::vector<int> TEST_ARR1 = {1, 2, 4, 1};
     std::vector<int> TEST_ARR2 = {3, 1, 4};
@@ -364,7 +364,7 @@ TEST(Pre4, CodingBat)
         EXPECT_EQ(EXP3.at(i), TEST3.at(i));
 }
 
-TEST(Post4, CodingBat)
+TEST(CodingBat, Post4)
 {
     std::vector<int> TEST_ARR1 = {2, 4, 1, 2};
     std::vector<int> TEST_ARR2 = {4, 1, 4, 2};
@@ -388,7 +388,7 @@ TEST(Post4, CodingBat)
         EXPECT_EQ(EXP3.at(i), TEST3.at(i));
 }
 
-TEST(NotAlone, CodingBat)
+TEST(CodingBat, NotAlone)
 {
     std::vector<int> TEST_ARR1 = {1, 2, 3};
     std::vector<int> TEST_ARR2 = {1, 2, 3, 2, 5, 2};
