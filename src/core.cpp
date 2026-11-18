@@ -354,3 +354,18 @@ std::vector<int> post4(std::vector<int> nums)
 
   return arr;
 }
+
+std::vector<int> not_alone(std::vector<int> nums, int val)
+{
+  if (nums.size() <= 2) return nums;
+
+  for (int i = 1; i < nums.size()-1; i++)
+  {
+    if (nums[i] == val && nums[i-1] != val && nums[i+1] != val)
+    {
+      nums[i] = std::max(nums[i-1], nums[i+1]);
+    }
+  }
+
+  return nums;
+}
