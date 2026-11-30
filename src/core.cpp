@@ -369,3 +369,20 @@ std::vector<int> not_alone(std::vector<int> nums, int val)
 
   return nums;
 }
+
+std::vector<int> zero_front(std::vector<int> nums)
+{
+  int idx = 0;
+
+  for (int i = 0; i < nums.size(); i++)
+  {
+    if (nums[i] == 0)
+    {
+      nums[i] = nums[idx];
+      nums[idx] = 0;
+      idx++;
+    }
+  }
+
+  return nums;
+}

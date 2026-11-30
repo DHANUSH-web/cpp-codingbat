@@ -38,5 +38,6 @@ std::vector<int> ten_run(std::vector<int> nums);
 std::vector<int> pre4(std::vector<int> nums);
 std::vector<int> post4(std::vector<int> nums);
 std::vector<int> not_alone(std::vector<int> nums, int val);
+std::vector<int> zero_front(std::vector<int> nums);
 
 #endif // CXX_CODINGBAT_INCLUDES_CORE_HPP

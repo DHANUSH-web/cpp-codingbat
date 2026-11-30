@@ -411,3 +411,27 @@ TEST(CodingBat, NotAlone)
     for (int i = 0; i < EXP3.size(); i++)
         EXPECT_EQ(EXP3.at(i), TEST3.at(i));
 }
+
+TEST(CodingBat, ZeroFront)
+{
+    std::vector<int> TEST_ARR1 = {1, 0, 0, 1};
+    std::vector<int> TEST_ARR2 = {0, 1, 1, 0, 1};
+    std::vector<int> TEST_ARR3 = {1, 0};
+
+    std::vector<int> EXP1 = {0, 0, 1, 1};
+    std::vector<int> EXP2 = {0, 0, 1, 1, 1};
+    std::vector<int> EXP3 = {0, 1};
+
+    std::vector<int> TEST2 = zero_front(TEST_ARR2);
+    std::vector<int> TEST1 = zero_front(TEST_ARR1);
+    std::vector<int> TEST3 = zero_front(TEST_ARR3);
+
+    for (int i = 0; i < EXP1.size(); i++)
+        EXPECT_EQ(EXP1.at(i), TEST1.at(i));
+
+    for (int i = 0; i < EXP2.size(); i++)
+        EXPECT_EQ(EXP2.at(i), TEST2.at(i));
+
+    for (int i = 0; i < EXP3.size(); i++)
+        EXPECT_EQ(EXP3.at(i), TEST3.at(i));
+}
