@@ -386,3 +386,23 @@ std::vector<int> zero_front(std::vector<int> nums)
 
   return nums;
 }
+
+std::vector<int> without_ten(std::vector<int> nums)
+{
+  int n = 0;
+
+  for (int i = 0; i < nums.size(); i++)
+  {
+    if (nums[i] != 10)
+    {
+      nums[n++] = nums[i];
+    }
+
+    if (i >= n)
+    {
+      nums[i] = 0;
+    }
+  }
+
+  return nums;
+}
