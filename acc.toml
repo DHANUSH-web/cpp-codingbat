@@ -1,0 +1,55 @@
+[project]
+name = "cpp-codingbat"
+version = "0.1.0"
+description = ""
+authors = []
+license = ""
+language = "cpp"                # "c" | "cpp"
+standard = "c++20"              # c++11 | c++14 | c++17 | c++20 | c++23 | c++26
+
+[toolchain]
+# Without a version here, acc sync selects LLVM and pins it in acc.lock.
+
+[sources]                       # src/ and tests/ are fixed
+includes = "includes"           # the project's headers
+extras = "extras"               # packages, managed by `acc package`
+output = "out"
+
+[targets.main.debug]
+name = "main"
+cflags = []
+ldflags = []
+lto = "off"                     # "off" | "thin" | "fat"
+
+[targets.main.release]
+name = "main"
+cflags = []
+ldflags = []
+lto = "thin"                    # "off" | "thin" | "fat"
+
+[targets.test.debug]
+name = "test_main"
+cflags = []
+ldflags = []
+lto = "off"
+
+[targets.test.release]
+name = "test_main"
+cflags = []
+ldflags = []
+lto = "thin"
+
+[archive.debug]
+name = "cpp-codingbat"
+type = ["static", "shared"]
+cflags = []
+ldflags = []
+
+[archive.release]
+name = "cpp-codingbat"
+type = ["static", "shared"]
+cflags = []
+ldflags = []
+
+[dependencies]
+gtest = { name = "googletest", author = "google", repo = "https://github.com/google/googletest", alias = "gtest", branch = "main", sources = ["googletest/src/gtest-all.cc"], includes = ["googletest/include", "googletest"] }

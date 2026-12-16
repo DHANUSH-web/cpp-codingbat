@@ -3,6 +3,7 @@
 #ifndef CXX_CODINGBAT_INCLUDES_CORE_HPP
 #define CXX_CODINGBAT_INCLUDES_CORE_HPP
 
+#include <cstdlib>
 #include <string>
 #include <vector>
 
